@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Medicinepharmacist.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="MedicineQuantiyManager.Designer.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Registar.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Accountstatus.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Request.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Createpatie.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Addmedicine.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="acceptdeny.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="MedicineQuantityManager.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Viewmedical.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Viewpatient.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,53 @@
+﻿
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Medicinemanager
+{
+    public class Dragging
+    {
+            
+            UserControl _userControl;
+
+            public Dragging(UserControl userControl)
+            {
+                _userControl = userControl;
+            }
+            private bool isDragging = false;
+            private Point StartingPosition = new Point(0, 0);
+
+            public void _MouseDown(object sender, MouseEventArgs e)
+            {
+                if (e.Button == MouseButtons.Left)
+                {
+                    isDragging = true;
+                    StartingPosition = e.Location; 
+                }
+            }
+
+            public void _MouseMove(object sender, MouseEventArgs e)
+            {
+                if (isDragging)
+                {
+                    _userControl.BringToFront();
+                    var newX = _userControl.Location.X + e.X - StartingPosition.X;
+                    var newY = _userControl.Location.Y + e.Y - StartingPosition.Y;
+                    _userControl.Location = new Point(newX, newY);
+                }
+            }
+
+            public void _MouseUp(object sender, MouseEventArgs e)
+            {
+                isDragging = false;
+            }
+
+            public void _Click(object sender, EventArgs e)
+            {
+                _userControl.BringToFront();
+            }
+        }
+    }
+
